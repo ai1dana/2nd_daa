@@ -8,7 +8,6 @@ public class BoyerMooreMajorityVote {
         if (nums == null || nums.length == 0) {
             return -1;
         }
-
         int candidate = -1;
         int count = 0;
 
